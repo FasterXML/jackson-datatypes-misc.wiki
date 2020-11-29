@@ -8,7 +8,11 @@ All modules are licensed under [Apache License, Version 2.0](https://www.apache.
 
 ### Javadocs
 
-* 2.11 (to be added)
+* 2.12
+    * [joda-money](http://FasterXML.github.com/jackson-datatypes-misc/javadoc/joda-money/2.12/)
+    * [jsr-353](http://FasterXML.github.com/jackson-datatypes-misc/javadoc/jsr-353/2.12/)
+    * [org.json](http://FasterXML.github.com/jackson-datatypes-misc/javadoc/json-org/2.12/)
+* 2.11
     * [joda-money](http://FasterXML.github.com/jackson-datatypes-misc/javadoc/joda-money/2.11/)
     * [jsr-353](http://FasterXML.github.com/jackson-datatypes-misc/javadoc/jsr-353/2.11/)
     * [org.json](http://FasterXML.github.com/jackson-datatypes-misc/javadoc/json-org/2.11/)
