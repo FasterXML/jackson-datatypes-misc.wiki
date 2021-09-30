@@ -9,6 +9,8 @@ All modules are licensed under [Apache License, Version 2.0](https://www.apache.
 ### Javadocs
 
 * 2.13
+    * [jakarta-jsonp](http://FasterXML.github.io/jackson-datatypes-misc/javadoc/jakarta-jsonp/2.13/) (NEW in 2.13)
+    * [jakarta-mail](http://FasterXML.github.io/jackson-datatypes-misc/javadoc/jakarta-mail/2.13/) (NEW in 2.13)
     * [joda-money](http://FasterXML.github.io/jackson-datatypes-misc/javadoc/joda-money/2.13/)
     * [jsr-353](http://FasterXML.github.io/jackson-datatypes-misc/javadoc/jsr-353/2.13/)
     * [org.json](http://FasterXML.github.io/jackson-datatypes-misc/javadoc/json-org/2.13/)
@@ -30,6 +32,8 @@ Most commonly artifacts are accessed using Maven, via Maven 2 repositories.
 
 * Group id: com.fasterxml.jackson.datatype
 * Artifact ids:
+    * `jackson-datatype-jakarta-jsonp`
+    * `jackson-datatype-jakarta-mail`
     * `jackson-datatype-joda-money`
     * `jackson-datatype-json-org`
     * `jackson-datatype-jsr353`
