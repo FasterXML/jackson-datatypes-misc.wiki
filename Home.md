@@ -8,6 +8,12 @@ All modules are licensed under [Apache License, Version 2.0](https://www.apache.
 
 ### Javadocs
 
+* 2.14
+    * [jakarta-jsonp](http://FasterXML.github.io/jackson-datatypes-misc/javadoc/jakarta-jsonp/2.14/)
+    * [jakarta-mail](http://FasterXML.github.io/jackson-datatypes-misc/javadoc/jakarta-mail/2.14/)
+    * [joda-money](http://FasterXML.github.io/jackson-datatypes-misc/javadoc/joda-money/2.14/)
+    * [jsr-353](http://FasterXML.github.io/jackson-datatypes-misc/javadoc/jsr-353/2.14/)
+    * [org.json](http://FasterXML.github.io/jackson-datatypes-misc/javadoc/json-org/2.14/)
 * 2.13
     * [jakarta-jsonp](http://FasterXML.github.io/jackson-datatypes-misc/javadoc/jakarta-jsonp/2.13/) (NEW in 2.13)
     * [jakarta-mail](http://FasterXML.github.io/jackson-datatypes-misc/javadoc/jakarta-mail/2.13/) (NEW in 2.13)
